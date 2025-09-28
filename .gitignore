@@ -1,0 +1,52 @@
+# Build directories
+build/
+*.build/
+*.xcodeproj/
+
+# Compiled objects
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Documentation
+*.dox
+*.pdf
+
+# Test outputs
+*.gcda
+*.gcno
+*.gcov
+
+# Coverage reports
+coverage/
+*.info
+
+# Package files
+*.tar.gz
+*.zip
+
+# OS generated files
+.DS_Store
+Thumbs.db
